@@ -1,0 +1,10 @@
+{
+  "name": "OXTAR ARENA",
+  "short_name": "OXTAR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#07121b",
+  "theme_color": "#07121b",
+  "icons": []
+}
